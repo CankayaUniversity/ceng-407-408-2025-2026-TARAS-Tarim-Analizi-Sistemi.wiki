@@ -654,10 +654,10 @@ This dataset provides **optimal soil and weather conditions** associated with **
 ### 4.1. **Use Cases**
 
 ####  4.1.1. **Use Case Diagram**
-<img width="1128" height="1182" alt="StakeholderUseCase" src="https://github.com/user-attachments/assets/910102fe-703b-4379-b4f3-a038787d41ea" />
+<img alt="StakeholderUseCase" src="https://github.com/user-attachments/assets/910102fe-703b-4379-b4f3-a038787d41ea" />
 
   Diagram 1: Stakeholder Use Case Diagram  
-<img width="1582" height="1982" alt="FarmerUseCase" src="https://github.com/user-attachments/assets/4e978837-1ebb-49c0-b7df-b79f6d87add0" />
+<img alt="FarmerUseCase" src="https://github.com/user-attachments/assets/4e978837-1ebb-49c0-b7df-b79f6d87add0" />
 
   Diagram 2: Farmer Use Case Diagram
 
@@ -880,10 +880,10 @@ This dataset provides **optimal soil and weather conditions** associated with **
 ### 4.2.1. **DFD Diagrams**
 
   * ##### **Level 0 \- Context Diagram**
-<img width="1829" height="756" alt="Data Flow Diagram L0" src="https://github.com/user-attachments/assets/d98e6e33-de36-4002-87dd-152b4e97a3c3" />
+<img width = "400px" alt="Data Flow Diagram L0" src="https://github.com/user-attachments/assets/d98e6e33-de36-4002-87dd-152b4e97a3c3" />
 
   * ##### **Level 1 DFD**
-<img width="3022" height="2235" alt="Data Flow Diagram L1" src="https://github.com/user-attachments/assets/7833818c-344b-4d73-b45f-d862f5710df8" />
+<img alt="Data Flow Diagram L1" src="https://github.com/user-attachments/assets/7833818c-344b-4d73-b45f-d862f5710df8" />
 
 ## 5. **Conclusion**
 
