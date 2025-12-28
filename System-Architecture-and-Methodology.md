@@ -273,6 +273,10 @@ The interface design adheres to web accessibility and readability principles, in
 
 To further reduce cognitive load, essential information is structured to be presented in a concise and visually separated manner. In addition, an AI-powered conversational assistant is planned as a core interaction mechanism to support users with varying levels of technological literacy \[6\].
 
+![1](https://github.com/user-attachments/assets/fd5c8b42-1eda-4e1b-9b42-9a062d489852)
+![3](https://github.com/user-attachments/assets/fe23ec5f-a1e3-43c0-bddd-2ffb5efc9d63)
+![5](https://github.com/user-attachments/assets/60f315ad-8601-4e5c-b699-b2e8131b3718)
+![7](https://github.com/user-attachments/assets/a20a2794-8dfb-4302-9956-b52e01834f55)
 
 # 7. Conclusion
 
