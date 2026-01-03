@@ -1,4 +1,4 @@
-# TARAS (Tarım Analiz & Simülasyon)
+# TARAS (Tarım Analiz Sistemi)
 ##  Descripton
 TARAS (Agricultural Analysis System) is a smart-agriculture platform designed to support data-driven decision making in irrigation management, crop health monitoring and sustainability assessment. The system integrates IoT-based field sensing, wireless communication, cloud data management, machine-learning models for irrigation prediction, computer-vision techniques for plant disease detection and digital-twin visualization into a single, farmer-oriented solution. Through a mobile application, farmers can monitor real-time and historical field conditions, receive explainable irrigation recommendations, analyze leaf images for early disease detection and visualize moisture distribution spatially while also tracking sustainability indicators such as water use and carbon footprint. By focusing on accessibility, low cost and scalability, TARAS aims to bridge the gap between advanced digital agriculture technologies and practical on-field use, promoting efficient resource utilization and sustainable farming practices.
 ## Documentation
