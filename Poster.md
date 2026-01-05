@@ -1,1 +1,1 @@
-[Project Poster](https://github.com/user-attachments/files/24436824/Taras.1.pdf)
+<img width="1414" height="2000" alt="Taras (5)" src="https://github.com/user-attachments/assets/e23af7e7-c68c-44a0-8ad8-2d0ab4d57bc8" />
