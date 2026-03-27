@@ -593,12 +593,18 @@ varying lighting conditions and display settings. Text sizes, spacing, and contr
 acuity and cognitive flexibility. To further reduce cognitive load, essential information is structured to be presented in a concise and visually separated manner. In addition, an AI-powered conversational assistant is planned as a core interaction mechanism to support users with varying levels of technological literacy [5]. 
 
 
-![1](https://github.com/user-attachments/assets/fd5c8b42-1eda-4e1b-9b42-9a062d489852)
-![3](https://github.com/user-attachments/assets/fe23ec5f-a1e3-43c0-bddd-2ffb5efc9d63)
-![2](https://github.com/user-attachments/assets/1e83fad9-c295-4015-9e2a-d61bb89898c1)
-![4](https://github.com/user-attachments/assets/b4a6037b-15aa-4bdf-99db-fd3e36d85b72)
-![5](https://github.com/user-attachments/assets/60f315ad-8601-4e5c-b699-b2e8131b3718)
-![7](https://github.com/user-attachments/assets/a20a2794-8dfb-4302-9956-b52e01834f55)
+
+
+
+
+![6](https://github.com/user-attachments/assets/b781b059-3b78-49c3-9ab4-5fcc78bdd38c)
+
+![1 ](https://github.com/user-attachments/assets/3d7c21e8-536e-4dcc-b13c-78fdd12779b7)
+![2](https://github.com/user-attachments/assets/ceff61c5-7470-47f7-8fed-4594a86c8866)
+![3](https://github.com/user-attachments/assets/2930edaa-301e-4c58-847a-ca7b6c7293c9)
+![4](https://github.com/user-attachments/assets/57ebe1cf-fcd9-48e9-88e2-b8b1b6b1067f)
+![5](https://github.com/user-attachments/assets/5673d2ec-c391-4a2c-a887-e4a336379c4b)
+
 
 # 7. Conclusion
 
