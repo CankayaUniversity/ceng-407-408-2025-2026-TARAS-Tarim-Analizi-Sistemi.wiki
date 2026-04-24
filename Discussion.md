@@ -3,7 +3,7 @@
 ## **1.1. Purpose of the Document**
 This chapter discusses the AI and machine-learning components of the TARAS precision-agriculture platform. Rather than restating implementation details already covered in the System Architecture and Methodology report, its purpose is interpretive: to justify the design decisions that shaped the two ML modules, to reflect on the results obtained from them, and to situate those results against comparable work in the literature. The discussion therefore focuses on why the chosen approaches are appropriate for the problem, what the experimental evidence tells us about their behaviour, and where the current design meets its limits.
 
-Throughout the chapter the Disease Detection and LLM-based Advisory modules are treated as separate subsystems. Although both contribute to the same decision-support workflow, they address different kinds of problems — one visual and discriminative, the other linguistic and generative — and they are therefore evaluated with different criteria and against different bodies of related work.
+Throughout the chapter the Disease Detection and LLM-based Advisory modules are treated as separate subsystems. Although both contribute to the same decision-support workflow, they address different kinds of problems , one visual and discriminative, the other linguistic and generative , and they are therefore evaluated with different criteria and against different bodies of related work.
 
 Where the discussion refers to specific results tables, performance metrics, or architectural diagrams, the reader is directed back to the corresponding sections of the main report. Where the current state of the system differs from the version originally documented in that report, those differences are made explicit.
 
