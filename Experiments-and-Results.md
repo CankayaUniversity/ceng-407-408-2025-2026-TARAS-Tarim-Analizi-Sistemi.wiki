@@ -9,21 +9,21 @@ The evaluation covers two subsystems: the vision-based disease detection module 
 ## **2. Disease Detection Module**
 ## **2.1 Evaluation Philosophy**
 
-The disease detection evaluation focuses on real-world generalization rather than laboratory-level accuracy. Although models trained on controlled datasets such as PlantVillage can achieve very high scores, these results may not transfer well to field conditions because of differences in lighting, background complexity, and image variability. Therefore, TARAS uses real-world performance as the main indicator of model quality.
+The disease detection evaluation focuses on real world generalization rather than laboratory level accuracy. Although models trained on controlled datasets such as PlantVillage can achieve very high scores, these results may not transfer well to field conditions because of differences in lighting, background complexity, and image variability. Therefore, TARAS uses real world performance as the main indicator of model quality.
 
-For this reason, natural-condition datasets are prioritized in validation and testing. The real-world test set (test_pd) is treated as the primary benchmark for deployment readiness, while additional datasets are used to support analysis and check consistency. This ensures that the reported results reflect practical use rather than idealized laboratory conditions.
+For this reason, natural condition datasets are prioritized in validation and testing. The real world test set (test_pd) is treated as the primary benchmark for deployment readiness, while additional datasets are used to support analysis and check consistency. This ensures that the reported results reflect practical use rather than idealized laboratory conditions.
 
 Overall, the evaluation emphasizes robustness, consistency, and practical applicability, so the selected model is not only accurate but also reliable in real agricultural environments.
 
 ## **2.2. Experimental Design Principles**
 
-### **2.2.1 Real-World-Oriented Evaluation Strategy**
+### **2.2.1 Real World Oriented Evaluation Strategy**
 
-The evaluation strategy reflects real deployment conditions, where agricultural images are captured with varying lighting, complex backgrounds, and partial occlusions. For this reason, laboratory-style datasets alone are not sufficient to measure real-world performance.
+The evaluation strategy reflects real deployment conditions, where agricultural images are captured with varying lighting, complex backgrounds, and partial occlusions. For this reason, laboratory style datasets alone are not sufficient to measure real world performance.
 
-The real-world test_pd dataset is used as the primary benchmark, and deployment decisions are based mainly on its results. The test_balanced dataset is used as a secondary benchmark to examine class-level behavior under a more controlled distribution.
+The real world test_pd dataset is used as the primary benchmark, and deployment decisions are based mainly on its results. The test_balanced dataset is used as a secondary benchmark to examine class level behavior under a more controlled distribution.
 
-This setup allows TARAS to evaluate both practical field performance and class-level consistency, reducing the risk of overestimating model quality under ideal laboratory conditions.
+This setup allows TARAS to evaluate both practical field performance and class level consistency, reducing the risk of overestimating model quality under ideal laboratory conditions.
 
 ### **2.2.2 Fair Model Comparison Protocol**
 
@@ -37,38 +37,38 @@ The evaluation separates benchmark comparison from final model selection, but bo
 
 The final deployment model is then selected from these results. Since all candidates are evaluated on the same revised dataset, the model with the strongest overall performance becomes the deployment candidate.
 
-This keeps model selection transparent and evidence-based, relying on direct experimental comparison rather than subjective preference or architectural assumptions.
+This keeps model selection transparent and evidence based, relying on direct experimental comparison rather than subjective preference or architectural assumptions.
 
 ## **2.3. Dataset and Data Pipeline**
 
 ### **2.3.1 Dataset Sources**
 
-The dataset combines laboratory and real-world image sources to address domain shift in plant disease detection. Models trained only on controlled laboratory images often perform well on similar data but fail to generalize to real field conditions, so TARAS includes both clean and natural images.
+The dataset combines laboratory and real world image sources to address domain shift in plant disease detection. Models trained only on controlled laboratory images often perform well on similar data but fail to generalize to real field conditions, so TARAS includes both clean and natural images.
 
-The training set combines PlantVillage images with real-world images from PlantDoc and curated external sources. This helps the model learn clear disease patterns from controlled images while also becoming robust to complex backgrounds, lighting changes, and field variability. Source balance is handled through sampling and training strategies rather than strict dataset separation.
+The training set combines PlantVillage images with real world images from PlantDoc and curated external sources. This helps the model learn clear disease patterns from controlled images while also becoming robust to complex backgrounds, lighting changes, and field variability. Source balance is handled through sampling and training strategies rather than strict dataset separation.
 
-Two test sets are used for evaluation. test_pd contains only real-world images from PlantDoc and curated external sources, and it is the primary benchmark for deployment performance. test_balanced combines PlantVillage and real-world images, with a higher proportion of PlantVillage samples, and is used to examine class-level behavior under a more balanced distribution.
+Two test sets are used for evaluation. test_pd contains only real world images from PlantDoc and curated external sources, and it is the primary benchmark for deployment performance. test_balanced combines PlantVillage and real world images, with a higher proportion of PlantVillage samples, and is used to examine class level behavior under a more balanced distribution.
 
-This setup exposes the model to real-world variability during training, prioritizes realistic evaluation, and still provides a secondary benchmark for controlled comparison.
+This setup exposes the model to real world variability during training, prioritizes realistic evaluation, and still provides a secondary benchmark for controlled comparison.
 
 ### **2.3.2 Dataset Construction Strategy**
 
-The dataset combines laboratory and real-world image sources to address domain shift in plant disease detection. Models trained only on controlled laboratory images often perform well on similar data but fail to generalize to field conditions, so TARAS includes both clean and natural images.
+The dataset combines laboratory and real world image sources to address domain shift in plant disease detection. Models trained only on controlled laboratory images often perform well on similar data but fail to generalize to field conditions, so TARAS includes both clean and natural images.
 
-The training set combines PlantVillage images with real-world images from PlantDoc and curated external sources. This helps the model learn clear disease patterns from controlled images while also becoming robust to complex backgrounds, lighting changes, and field variability. Source balance is handled through sampling and training strategies rather than strict separation.
+The training set combines PlantVillage images with real world images from PlantDoc and curated external sources. This helps the model learn clear disease patterns from controlled images while also becoming robust to complex backgrounds, lighting changes, and field variability. Source balance is handled through sampling and training strategies rather than strict separation.
 
-For evaluation, two test sets are used. test_pd contains only real-world images from PlantDoc and curated external sources, and serves as the primary benchmark for deployment performance. test_balanced combines PlantVillage and real-world images, with a higher proportion of PlantVillage samples, and is used to analyze class-level behavior under a more balanced distribution.
+For evaluation, two test sets are used. test_pd contains only real world images from PlantDoc and curated external sources, and serves as the primary benchmark for deployment performance. test_balanced combines PlantVillage and real world images, with a higher proportion of PlantVillage samples, and is used to analyze class level behavior under a more balanced distribution.
 
-This setup exposes the model to real-world variability during training, prioritizes realistic evaluation, and still provides a secondary benchmark for controlled comparison.
+This setup exposes the model to real world variability during training, prioritizes realistic evaluation, and still provides a secondary benchmark for controlled comparison.
 
 
 ### **2.3.3 Data Cleaning and Validation**
 
 Before training, the dataset is cleaned and validated to ensure consistency across all sources. Since the images come from public datasets and manually collected external sources, removing data quality issues is necessary for reliable training.
 
-First, exact duplicates and near-identical images are removed to prevent overfitting to repeated samples. This is especially important when combining multiple datasets, since the same PlantVillage or external images may appear in more than one repository.
+First, exact duplicates and near identical images are removed to prevent overfitting to repeated samples. This is especially important when combining multiple datasets, since the same PlantVillage or external images may appear in more than one repository.
 
-Label consistency is also checked carefully. Real-world images have a higher risk of incorrect or ambiguous labels, so each image is reviewed against its visible symptoms. Images with uncertain or low-confidence labels are excluded.
+Label consistency is also checked carefully. Real world images have a higher risk of incorrect or ambiguous labels, so each image is reviewed against its visible symptoms. Images with uncertain or low confidence labels are excluded.
 
 These steps ensure that training is based on clean, reliable, and representative data, improving the stability and generalizability of the model.
 
@@ -76,14 +76,14 @@ These steps ensure that training is based on clean, reliable, and representative
 
 A consistent preprocessing pipeline is applied to all images to ensure model compatibility and stable training. Since the dataset includes images from different sources with varying resolutions, formats, lighting conditions, and color profiles, preprocessing standardizes the input data.
 
-All images are resized to the fixed resolution required by the model, while preserving aspect ratio as much as possible to avoid distorting disease patterns. They are then converted into tensors and normalized using standard mean and standard deviation values, aligning the input distribution with the expectations of pre-trained backbone models.
+All images are resized to the fixed resolution required by the model, while preserving aspect ratio as much as possible to avoid distorting disease patterns. They are then converted into tensors and normalized using standard mean and standard deviation values, aligning the input distribution with the expectations of pretrained backbone models.
 
 Color channels are also standardized to reduce unnecessary variation between image sources. The same preprocessing steps are used during both training and inference, ensuring that the model receives inputs with consistent statistical properties in both phases.
 
 
 ### **2.3.5 Data Augmentation Strategy**
 
-Data augmentation is used during training to improve generalization to real-world conditions. Since field images vary in orientation, lighting, and background complexity, augmentation helps the model become less dependent on specific visual patterns in the training data.
+Data augmentation is used during training to improve generalization to real world conditions. Since field images vary in orientation, lighting, and background complexity, augmentation helps the model become less dependent on specific visual patterns in the training data.
 
 The pipeline includes random horizontal flipping, small rotations, controlled cropping, and mild brightness and contrast changes. These transformations help the model handle differences in viewpoint, leaf orientation, and illumination.
 
@@ -91,45 +91,45 @@ Augmentations are kept realistic so that disease symptoms are not distorted. The
 
 ### **2.3.6 Dataset Splitting Strategy**
 
-The dataset is split into training, validation, and test sets to support both effective learning and reliable evaluation. Since the goal is real-world deployment, validation and test sets are designed to reflect practical usage conditions.
+The dataset is split into training, validation, and test sets to support both effective learning and reliable evaluation. Since the goal is real world deployment, validation and test sets are designed to reflect practical usage conditions.
 
-The training set contains 5,913 images across 12 classes, combining PlantVillage images with real-world images from PlantDoc and curated external sources. This hybrid structure helps the model learn clear disease patterns from controlled images while also adapting to more complex field conditions.
+The training set contains 5,913 images across 12 classes, combining PlantVillage images with real world images from PlantDoc and curated external sources. This hybrid structure helps the model learn clear disease patterns from controlled images while also adapting to more complex field conditions.
 
-Two validation sets are used during training. val_pd contains 182 real-world images and serves as the main validation source for realistic conditions. val_pv contains 518 PlantVillage-like images and provides a more stable reference for model behavior. Model selection is based on a weighted validation score:
+Two validation sets are used during training. val_pd contains 182 real world images and serves as the main validation source for realistic conditions. val_pv contains 518 PlantVillage like images and provides a more stable reference for model behavior. Model selection is based on a weighted validation score:
 
 **0.65 × val_pd Macro F1 + 0.35 × val_pv Macro F1**
 
-This weighting prioritizes real-world performance while still benefiting from the consistency of cleaner data.
-For testing, two distinct datasets are defined. The test_pd set includes 244 images composed entirely of real-world data collected from PlantDoc and manually curated external sources. This dataset serves as the primary benchmark for evaluating deployment readiness. In contrast, the test_balanced set contains 275 images, consisting of a mixture of PlantVillage and real-world samples, with a higher proportion of PlantVillage images. This dataset is used to analyze class-level performance under a more balanced and controlled distribution.
+This weighting prioritizes real world performance while still benefiting from the consistency of cleaner data.
+For testing, two distinct datasets are defined. The test_pd set includes 244 images composed entirely of real world data collected from PlantDoc and manually curated external sources. This dataset serves as the primary benchmark for evaluating deployment readiness. In contrast, the test_balanced set contains 275 images, consisting of a mixture of PlantVillage and real world samples, with a higher proportion of PlantVillage images. This dataset is used to analyze class level performance under a more balanced and controlled distribution.
 
 This splitting strategy ensures that the model is evaluated primarily on realistic conditions while still allowing for controlled comparison and detailed performance analysis across different data distributions.
 
 ## **2.4. Model Architectures**
 
-### **2.4.1 CNN-Based Models**
+### **2.4.1 CNN Based Models**
 
 CNN architectures are included as strong baselines for image classification. They are widely used in plant disease detection because they capture local visual features such as texture, color changes, and lesion patterns, which are important for distinguishing diseases.
 
-This study evaluates two CNN-based architectures: EfficientNetV2 and ConvNeXt. EfficientNetV2 offers a strong balance between accuracy and computational efficiency through optimized scaling of depth, width, and resolution. ConvNeXt is a modern CNN that adopts some transformer-inspired design choices while keeping the efficiency of convolutional operations, making it effective for complex visual patterns.
+This study evaluates two CNN based architectures: EfficientNetV2 and ConvNeXt. EfficientNetV2 offers a strong balance between accuracy and computational efficiency through optimized scaling of depth, width, and resolution. ConvNeXt is a modern CNN that adopts some transformer-inspired design choices while keeping the efficiency of convolutional operations, making it effective for complex visual patterns.
 
-All models are trained and evaluated under the same dataset and experimental conditions. This ensures a fair comparison and helps determine whether transformer-based architectures provide meaningful improvements over strong CNN baselines.
+All models are trained and evaluated under the same dataset and experimental conditions. This ensures a fair comparison and helps determine whether transformer based architectures provide meaningful improvements over strong CNN baselines.
 
-### **2.4.2 Transformer-Based Models**
+### **2.4.2 Transformer Based Models**
 
-In addition to CNN-based architectures, transformer-based models are evaluated to assess their effectiveness in plant disease classification under real-world conditions. Unlike traditional CNNs, which primarily focus on local spatial features, transformer models are designed to capture both local and global relationships within an image through self-attention mechanisms. This allows them to model broader contextual information, which can be particularly useful for distinguishing visually similar disease patterns.
+In addition to CNN based architectures, transformer based models are evaluated to assess their effectiveness in plant disease classification under real-world conditions. Unlike traditional CNNs, which primarily focus on local spatial features, transformer models are designed to capture both local and global relationships within an image through self attention mechanisms. This allows them to model broader contextual information, which can be particularly useful for distinguishing visually similar disease patterns.
 
-In this study, two transformer-based architectures are considered: Swin-Tiny and Swin-Small. Both models are based on the Swin Transformer architecture, which applies a hierarchical design with shifted window-based self-attention. This structure enables efficient computation while preserving the ability to integrate information across different regions of the image. As a result, Swin models can effectively balance local feature extraction with global context awareness.
+In this study, two transformer based architectures are considered: Swin Tiny and Swin Small. Both models are based on the Swin Transformer architecture, which applies a hierarchical design with shifted window based self attention. This structure enables efficient computation while preserving the ability to integrate information across different regions of the image. As a result, Swin models can effectively balance local feature extraction with global context awareness.
 
-The Swin-Small model, in particular, is included as a higher-capacity variant to evaluate whether increased model complexity leads to improved performance on the revised dataset. All transformer-based models are trained under the same experimental conditions as the CNN-based models to ensure a fair and consistent comparison.
+The Swin Small model, in particular, is included as a higher capacity variant to evaluate whether increased model complexity leads to improved performance on the revised dataset. All transformer based models are trained under the same experimental conditions as the CNN based models to ensure a fair and consistent comparison.
 
-By including transformer architectures in the evaluation, the study aims to determine whether their ability to capture long-range dependencies provides an advantage over CNN-based approaches in handling real-world variability and fine-grained disease distinctions.
+By including transformer architectures in the evaluation, the study aims to determine whether their ability to capture long range dependencies provides an advantage over CNN based approaches in handling real world variability and fine grained disease distinctions.
 
 
 ### **2.4.3 Architectural Differences**
 
-The evaluated architectures differ mainly in how they capture visual information. CNN-based models such as EfficientNetV2 and ConvNeXt use convolutional operations to extract local features like texture, edges, color changes, spots, and lesions. These features are especially important for identifying fine-grained disease symptoms.
+The evaluated architectures differ mainly in how they capture visual information. CNN based models such as EfficientNetV2 and ConvNeXt use convolutional operations to extract local features like texture, edges, color changes, spots, and lesions. These features are especially important for identifying fine grained disease symptoms.
 
-Transformer-based models such as Swin-Tiny and Swin-Small use self-attention to model relationships between different image regions. This helps them capture both local details and broader leaf-level context, which is useful when symptoms are subtle or spread across larger areas.
+Transformer based models such as Swin Tiny and Swin Small use self attention to model relationships between different image regions. This helps them capture both local details and broader leaf level context, which is useful when symptoms are subtle or spread across larger areas.
 
 CNNs build spatial hierarchies through stacked convolutional layers, while Swin Transformers use a hierarchical structure with shifted window attention to share information between neighboring regions efficiently. Comparing both model families under the same conditions helps determine which approach is more suitable for plant disease detection.
 
