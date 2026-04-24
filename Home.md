@@ -2,11 +2,15 @@
 ##  Descripton
 TARAS (Agricultural Analysis System) is a smart-agriculture platform designed to support data-driven decision making in irrigation management, crop health monitoring and sustainability assessment. The system integrates IoT-based field sensing, wireless communication, cloud data management, machine-learning models for irrigation prediction, computer-vision techniques for plant disease detection and digital-twin visualization into a single, farmer-oriented solution. Through a mobile application, farmers can monitor real-time and historical field conditions, receive explainable irrigation recommendations, analyze leaf images for early disease detection and visualize moisture distribution spatially while also tracking sustainability indicators such as water use and carbon footprint. By focusing on accessibility, low cost and scalability, TARAS aims to bridge the gap between advanced digital agriculture technologies and practical on-field use, promoting efficient resource utilization and sustainable farming practices.
 ## Documentation
-* [Project Poster](https://github.com/user-attachments/files/24436800/Taras.1.pdf)
+- [Project Poster](https://github.com/user-attachments/files/24436800/Taras.1.pdf)
 - [Literature & Technology Review](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analiz-ve-Simulasyon/wiki/Literature-&-Technology-Review)
 - [Software Requirements Specification](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analiz-ve-Simulasyon/wiki/Software-Requirements-Specification)
 - [System Architecture & Methodology](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analiz-ve-Simulasyon/wiki/System-Architecture-and-Methodology)
 - [CENG 407 Project Report](https://github.com/user-attachments/files/24419047/CENG.407.Project.Report.pdf)
+- [Discussion](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analizi-Sistemi/wiki/Discussion)
+- [Implementation](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analizi-Sistemi/wiki/Implementation)
+- [Testing & Validation](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analiz-ve-Simulasyon/wiki/Testing-&-Validation)
+
 ## Advisor
 Doç. Dr. Gül TOKDEMİR
 ## Members
