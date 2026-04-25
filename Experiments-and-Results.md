@@ -241,12 +241,14 @@ In addition to overall performance metrics, the behavior of the model is analyze
       Test_PD_Results:
            Classification Report:
 
-<img width="708" height="501" alt="ds18" src="https://github.com/user-attachments/assets/2e986a6c-0b23-4dc2-b331-3c1a8e250aff" />
+<img width="584" height="597" alt="dc20" src="https://github.com/user-attachments/assets/e084dea9-5a36-45aa-8bdf-530227759aec" />
+
 
       Test_Balanced_Results:
            Classification Report:
 
-<img width="714" height="499" alt="dc19" src="https://github.com/user-attachments/assets/9f6c6e0f-4dba-4644-8bea-e0e96d52c6a1" />
+<img width="533" height="588" alt="dc21" src="https://github.com/user-attachments/assets/98889f2c-9af1-4d72-bbff-f8715e1eecfb" />
+
 
 Per-class results are analyzed to understand how the model performs across different disease categories. The classification reports for test_pd and test_balanced are presented in the tables above.
 
@@ -262,7 +264,11 @@ Overall, the per-class analysis shows strong performance across most categories 
 
 To further analyze model errors, confusion matrices for both test_pd and test_balanced datasets are examined. The matrices illustrate the relationship between true class labels and predicted outputs, allowing detailed inspection of misclassification patterns. 
 
-<img width="594" height="373" alt="ds 20" src="https://github.com/user-attachments/assets/711613ae-5e5d-489d-8303-329e3dd6bcfe" />
+<img width="739" height="652" alt="test_BALANCED" src="https://github.com/user-attachments/assets/4fd9c681-4a57-4d7e-8e64-051bfc6b6c13" />
+
+
+<img width="739" height="654" alt="test_pd" src="https://github.com/user-attachments/assets/2a280be0-8e21-4928-99e0-99d26d04f256" />
+
 **Figure 1:** Confusion matrices for test_pd (real-world) and  test_balanced datasets.
 
 The confusion matrices show strong diagonal dominance in both datasets, meaning most samples are correctly classified. This matches the high accuracy and Macro F1-scores reported earlier.
