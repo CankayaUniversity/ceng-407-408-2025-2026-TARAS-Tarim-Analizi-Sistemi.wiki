@@ -127,13 +127,15 @@ Per-class results of the final Swin-Smal model show that:
           Test_PD_Results:
                     Classification Report:
 
-<img width="723" height="511" alt="ds13" src="https://github.com/user-attachments/assets/cfc50066-3bf8-44c3-a065-4d177966b670" />
+<img width="584" height="597" alt="dc20" src="https://github.com/user-attachments/assets/d3009513-d893-4161-bb4e-6fe8a219b3c3" />
+
 
 
             Test_PD_Results:
                      Classification Report:
 
-<img width="726" height="501" alt="ds14" src="https://github.com/user-attachments/assets/fe19e9ed-9d82-49eb-bf89-8b2ecb6879ae" />
+
+<img width="533" height="588" alt="dc21" src="https://github.com/user-attachments/assets/c21d1490-102b-4033-b2f0-3878d51221ce" />
 
 
 ## **2.6. Interpretation of Results** 
