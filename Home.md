@@ -11,7 +11,7 @@ TARAS (Agricultural Analysis System) is a smart-agriculture platform designed to
 - [Implementation](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analizi-Sistemi/wiki/Implementation)
 - [Testing & Validation](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analiz-ve-Simulasyon/wiki/Testing-&-Validation)
 - [Experiments and Results](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analizi-Sistemi/wiki/Experiments-and-Results)
-
+- [Conclusions and Future Work](/CankayaUniversity/ceng-407-408-2025-2026-TARAS-Tarim-Analizi-Sistemi/wiki/Conclusions-and-Future-Work)
 ## Advisor
 Doç. Dr. Gül TOKDEMİR
 ## Members
