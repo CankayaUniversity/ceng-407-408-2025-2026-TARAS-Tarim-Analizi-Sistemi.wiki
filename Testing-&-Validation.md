@@ -52,9 +52,9 @@ Testing happened in two places: a lab bench for controlled work and a small pot 
 
    Tests reported here ran against the current production firmware for both sensor and gateway, which is the HTTPS-capable build with TLS validation against a pinned Let's Encrypt root CA. The three-probe calibration variant of the sensor firmware is what we used for the multi-probe work.
 
-<img width="450" src="https://github.com/user-attachments/assets/2139cd92-1aa9-4409-bb1d-38db469c8e57" />
+<img width="425" src="https://github.com/user-attachments/assets/2139cd92-1aa9-4409-bb1d-38db469c8e57" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ea9eb74b-f33b-4537-92ef-69e014ade840" />
+<img width="425" src="https://github.com/user-attachments/assets/ea9eb74b-f33b-4537-92ef-69e014ade840" />
 
 # **5. Requirement-to-Test Traceability**
 
