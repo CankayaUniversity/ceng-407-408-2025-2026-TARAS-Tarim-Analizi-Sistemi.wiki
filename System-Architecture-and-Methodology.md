@@ -118,77 +118,77 @@ The TARAS mobile app operates as a client that interacts with the cloud-based ba
 
 ### **3.3.1. Activity Diagrams**
 
-<img width="450" src="https://github.com/user-attachments/assets/7eeff5c8-992c-4a7d-8ac0-2897bc05ef37" />
+<img width="400" src="https://github.com/user-attachments/assets/7eeff5c8-992c-4a7d-8ac0-2897bc05ef37" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ded00da0-79ad-4d30-9e51-be934734653e" />
+<img width="400" src="https://github.com/user-attachments/assets/ded00da0-79ad-4d30-9e51-be934734653e" />
 
-<img width="450" src="https://github.com/user-attachments/assets/4bc5b3ae-422f-4401-985b-632b804decbb" />
+<img width="400" src="https://github.com/user-attachments/assets/4bc5b3ae-422f-4401-985b-632b804decbb" />
 
-<img width="450" src="https://github.com/user-attachments/assets/f4b154d6-1f62-4ce6-9ecf-e296f7a730b7" />
+<img width="400" src="https://github.com/user-attachments/assets/f4b154d6-1f62-4ce6-9ecf-e296f7a730b7" />
 
-<img width="450" src="https://github.com/user-attachments/assets/168d0c6c-2f01-42b3-bd59-fa1620176373" />
+<img width="400" src="https://github.com/user-attachments/assets/168d0c6c-2f01-42b3-bd59-fa1620176373" />
 
-<img width="450" src="https://github.com/user-attachments/assets/bd41f7ce-c136-4a25-b273-c60afa8fc96a" />
+<img width="400" src="https://github.com/user-attachments/assets/bd41f7ce-c136-4a25-b273-c60afa8fc96a" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ce80cac2-032b-4381-9ebb-0497b770edc6" />
+<img width="400" src="https://github.com/user-attachments/assets/ce80cac2-032b-4381-9ebb-0497b770edc6" />
 
-<img width="450" src="https://github.com/user-attachments/assets/6ad71013-ee37-4afa-a75b-0d6b6c418ef1" />
+<img width="400" src="https://github.com/user-attachments/assets/6ad71013-ee37-4afa-a75b-0d6b6c418ef1" />
 
-<img width="450" src="https://github.com/user-attachments/assets/b9296d41-250b-4fc9-9de9-cd2023635d8e" />
+<img width="400" src="https://github.com/user-attachments/assets/b9296d41-250b-4fc9-9de9-cd2023635d8e" />
 
-<img width="450" src="https://github.com/user-attachments/assets/af59aa63-2618-43c2-ab37-0d8e7730315e" />
+<img width="400" src="https://github.com/user-attachments/assets/af59aa63-2618-43c2-ab37-0d8e7730315e" />
 
-<img width="450" src="https://github.com/user-attachments/assets/1ab8dbb1-8297-4fc0-a3bc-3a7a19515235" />
+<img width="400" src="https://github.com/user-attachments/assets/1ab8dbb1-8297-4fc0-a3bc-3a7a19515235" />
 
-<img width="450" src="https://github.com/user-attachments/assets/e480c7b1-d050-4e52-b2c0-faa3613066f8" />
+<img width="400" src="https://github.com/user-attachments/assets/e480c7b1-d050-4e52-b2c0-faa3613066f8" />
 
-<img width="450" src="https://github.com/user-attachments/assets/4847392d-c173-4d22-8079-2641c3341667" />
+<img width="400" src="https://github.com/user-attachments/assets/4847392d-c173-4d22-8079-2641c3341667" />
 
-<img width="450" src="https://github.com/user-attachments/assets/28cc0db0-867f-4cd7-b56d-64462df23565" />
+<img width="400" src="https://github.com/user-attachments/assets/28cc0db0-867f-4cd7-b56d-64462df23565" />
 
-<img width="450" src="https://github.com/user-attachments/assets/0cfce2a6-18a4-4d15-992e-57942290b01b" />
+<img width="400" src="https://github.com/user-attachments/assets/0cfce2a6-18a4-4d15-992e-57942290b01b" />
 
-<img width="450" src="https://github.com/user-attachments/assets/4ccfb4f6-3507-43f0-9b64-d0eb1003eadc" />
+<img width="400" src="https://github.com/user-attachments/assets/4ccfb4f6-3507-43f0-9b64-d0eb1003eadc" />
 
-<img width="450" src="https://github.com/user-attachments/assets/f48005bb-fe8f-4507-a1ae-b774c911f1c9" />
+<img width="400" src="https://github.com/user-attachments/assets/f48005bb-fe8f-4507-a1ae-b774c911f1c9" />
 
 ### **3.3.2. Sequence Diagrams**
 
-<img width="450" src="https://github.com/user-attachments/assets/ccb9ebb5-76ae-4569-941c-dc7f8d16849f" />
+<img width="400" src="https://github.com/user-attachments/assets/ccb9ebb5-76ae-4569-941c-dc7f8d16849f" />
 
-<img width="450" src="https://github.com/user-attachments/assets/f6a3784f-8262-40f1-be3a-29355dcaeae0" />
+<img width="400" src="https://github.com/user-attachments/assets/f6a3784f-8262-40f1-be3a-29355dcaeae0" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ad879904-876b-4eba-8258-5092596ec965" />
+<img width="400" src="https://github.com/user-attachments/assets/ad879904-876b-4eba-8258-5092596ec965" />
 
-<img width="450" src="https://github.com/user-attachments/assets/7ecc0102-727a-49d3-a877-6477c9b56c52" />
+<img width="400" src="https://github.com/user-attachments/assets/7ecc0102-727a-49d3-a877-6477c9b56c52" />
 
-<img width="450" src="https://github.com/user-attachments/assets/564747ff-b091-4b67-8e27-30dc75c17c35" />
+<img width="400" src="https://github.com/user-attachments/assets/564747ff-b091-4b67-8e27-30dc75c17c35" />
 
-<img width="450" src="https://github.com/user-attachments/assets/64364ca3-1b40-488c-aea9-772670cfb9ba" />
+<img width="400" src="https://github.com/user-attachments/assets/64364ca3-1b40-488c-aea9-772670cfb9ba" />
 
-<img width="450" src="https://github.com/user-attachments/assets/c12d4877-7980-4b36-9a1b-2f1adf6a58eb" />
+<img width="400" src="https://github.com/user-attachments/assets/c12d4877-7980-4b36-9a1b-2f1adf6a58eb" />
 
-<img width="450" src="https://github.com/user-attachments/assets/3bd24694-197e-4425-8aee-c7c88a060f21" />
+<img width="400" src="https://github.com/user-attachments/assets/3bd24694-197e-4425-8aee-c7c88a060f21" />
 
-<img width="450" src="https://github.com/user-attachments/assets/09d2a06a-51f6-4b3d-b499-af2fcc17204a" />
+<img width="400" src="https://github.com/user-attachments/assets/09d2a06a-51f6-4b3d-b499-af2fcc17204a" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ce0bfe67-cc24-4e37-91fb-e4834d25ad94" />
+<img width="400" src="https://github.com/user-attachments/assets/ce0bfe67-cc24-4e37-91fb-e4834d25ad94" />
 
-<img width="450" src="https://github.com/user-attachments/assets/8f376339-39b0-40eb-b99a-474ecde34596" />
+<img width="400" src="https://github.com/user-attachments/assets/8f376339-39b0-40eb-b99a-474ecde34596" />
 
-<img width="450" src="https://github.com/user-attachments/assets/a7034ca2-d7c2-4136-b739-0eb124d354a8" />
+<img width="400" src="https://github.com/user-attachments/assets/a7034ca2-d7c2-4136-b739-0eb124d354a8" />
 
-<img width="450" src="https://github.com/user-attachments/assets/4070fa7b-3257-4d3d-b1b2-8ac3c27bdb4d" />
+<img width="400" src="https://github.com/user-attachments/assets/4070fa7b-3257-4d3d-b1b2-8ac3c27bdb4d" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ce419e67-65bc-4b26-b3bb-656314a1dd78" />
+<img width="400" src="https://github.com/user-attachments/assets/ce419e67-65bc-4b26-b3bb-656314a1dd78" />
 
-<img width="450" src="https://github.com/user-attachments/assets/ab39bd4d-4a70-49ba-94e7-977ba72c0ee8" />
+<img width="400" src="https://github.com/user-attachments/assets/ab39bd4d-4a70-49ba-94e7-977ba72c0ee8" />
 
-<img width="450" src="https://github.com/user-attachments/assets/0581668e-309b-40e2-9ecf-e7b5644fa21c" />
+<img width="400" src="https://github.com/user-attachments/assets/0581668e-309b-40e2-9ecf-e7b5644fa21c" />
 
-<img width="450" src="https://github.com/user-attachments/assets/e12c3ba0-55e3-423c-b361-c32a65ab038d" />
+<img width="400" src="https://github.com/user-attachments/assets/e12c3ba0-55e3-423c-b361-c32a65ab038d" />
 
-<img width="450" src="https://github.com/user-attachments/assets/1d72c832-1b65-4fe4-9841-92884531dc16" />
+<img width="400" src="https://github.com/user-attachments/assets/1d72c832-1b65-4fe4-9841-92884531dc16" />
 
 
 
