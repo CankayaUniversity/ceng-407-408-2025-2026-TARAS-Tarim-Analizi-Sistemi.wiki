@@ -167,9 +167,8 @@ Classes with distinctive symptoms (powdery_mildew, rust, leaf_mold) are essentia
 
 Errors concentrate on visually similar classes rather than spreading randomly. The dominant confusion is bacterial_spot with septoria_leaf_spot, two tomato leaf-spot diseases with near-identical lesions. Early_blight and late_blight are confused with each other, as are the two corn diseases, corn_northern_leaf_blight and corn_gray_leaf_spot. These pairings explain the low field F1 of those classes and match the per-class results above.
 
-<img width="600" src="https://github.com/user-attachments/assets/20a334c8-4a1c-4bfc-b72c-70725440ce54" />
-
-<img width="600" src="https://github.com/user-attachments/assets/f80c62cb-d9e8-484d-9c76-383bdd162265" />
+<img width="450" src="https://github.com/user-attachments/assets/20a334c8-4a1c-4bfc-b72c-70725440ce54" />
+<img width="450" src="https://github.com/user-attachments/assets/f80c62cb-d9e8-484d-9c76-383bdd162265" />
 
 ## **2.8. Generalization and Robustness Analysis**
 
